@@ -1,0 +1,16 @@
+{
+  "enabled": false,
+  "hooks": {
+    "PreInvocation": [
+      {
+        "command": "python3 ./scripts/session_start.py || exit 0"
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "run_command|run_shell_command",
+        "command": "python3 ./scripts/pre_tool_guard.py || exit 0"
+      }
+    ]
+  }
+}

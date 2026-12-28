@@ -1,0 +1,43 @@
+# Version control and ignore metadata
+.git/
+.gitignore
+.gcloudignore
+
+# Runtime data and internal agent files
+.atlas/
+.agents/
+
+# Local secrets and certificates
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+*.p12
+*.pfx
+
+# Source maps and generated frontend/build metadata
+*.map
+*.d.ts
+*.tsbuildinfo
+
+# SQLite transient files
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Python build and cache artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Tests, examples, and verification scripts
+tests/
+examples/
+scripts/verify_all.sh

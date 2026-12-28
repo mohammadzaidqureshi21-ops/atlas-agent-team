@@ -1,0 +1,43 @@
+# Runtime data and SQLite WAL files
+.atlas/
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+*.p12
+*.pfx
+
+# Internal teamwork artifacts (keep .agents/plugins/ tracked)
+.agents/teamwork/
+
+# Python build and cache files
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Test reports
+test-results/
+playwright-report/
+
+# OS and editor metadata
+.DS_Store
+*.swp
+.vscode/
+.idea/

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlas Agent Team — Command Center</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">A</div>
+        <div>
+          <div class="brand-name" id="brandName">Atlas Agent Team</div>
+          <div class="brand-sub">Command Center</div>
+        </div>
+      </div>
+
+      <nav class="nav" id="mainNav">
+        <button class="nav-btn active" data-view="launcher" type="button">Home</button>
+        <button class="nav-btn" data-view="roster" type="button">Agents Roster</button>
+        <button class="nav-btn" data-view="dag" type="button">DAG Board</button>
+        <button class="nav-btn" data-view="approvals" type="button">Approvals <span class="badge" id="pendingBadge">0</span></button>
+        <button class="nav-btn" data-view="artifacts" type="button">Artifacts</button>
+        <button class="nav-btn" data-view="memory" type="button">Memory &amp; Ops</button>
+        <button class="nav-btn" data-view="audit" type="button">Replay &amp; Audit</button>
+        <button class="nav-btn" data-view="settings" type="button">Settings</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="btn-secondary full-width" id="themeToggle" type="button">Switch Theme</button>
+        <div class="status-line" id="healthIndicator">Checking status…</div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <div>
+          <h1 class="page-title" id="viewTitle">Mission Launcher</h1>
+          <p class="page-subtitle" id="viewSubtitle">Accepts English, Hindi, or Hinglish requests and always replies in English.</p>
+        </div>
+        <div class="topbar-meta" id="engineChip">Mode: loading…</div>
+      </header>
+
+      <section id="viewRoot" class="view-root" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

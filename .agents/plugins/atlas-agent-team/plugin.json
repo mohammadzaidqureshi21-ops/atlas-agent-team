@@ -1,0 +1,10 @@
+{
+  "name": "atlas-agent-team",
+  "displayName": "Atlas Agent Team",
+  "version": "0.1.0",
+  "description": "Local-first 8-specialist AI agent team with bilingual EN/HI/Hinglish intake, strict English-only replies, safety sandbox, and Stdio MCP tools.",
+  "skills": "skills",
+  "rules": "rules",
+  "hooks": "hooks.json",
+  "disabled": false
+}
